@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolos Modernos y Medios de Transmisión - Enciclopedia Tecnológica</title>
+    <style>
+        /* Estilos generales */
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #202122;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Encabezado */
+        
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #a2a9b1;
+            padding: 10px 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #0645ad;
+        }
+        /* Navegación */
+        
+        nav {
+            background-color: #f8f9fa;
+            border-bottom: 1px solid #a2a9b1;
+            padding: 10px 0;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+        }
+        
+        nav li {
+            margin-right: 20px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #0645ad;
+        }
+        
+        nav a:hover {
+            text-decoration: underline;
+        }
+        /* Contenido principal */
+        
+        .main-content {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .content {
+            flex: 1;
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #a2a9b1;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .sidebar {
+            width: 300px;
+            margin-left: 20px;
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 15px;
+        }
+        /* Títulos */
+        
+        h1 {
+            font-size: 1.8rem;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            border-bottom: 1px solid #a2a9b1;
+            padding-bottom: 5px;
+        }
+        
+        h3 {
+            font-size: 1.2rem;
+        }
+        /* Tablas */
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        table,
+        th,
+        td {
+            border: 1px solid #a2a9b1;
+        }
+        
+        th,
+        td {
+            padding: 8px 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #eaecf0;
+        }
+        /* Imágenes y figuras */
+        
+        figure {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        figcaption {
+            font-size: 0.9rem;
+            color: #54595d;
+            margin-top: 5px;
+        }
+        /* Citas y referencias */
+        
+        blockquote {
+            border-left: 4px solid #eaecf0;
+            padding-left: 15px;
+            margin: 15px 0;
+            color: #54595d;
+        }
+        
+        .references {
+            font-size: 0.9rem;
+            margin-top: 30px;
+        }
+        
+        .references ol {
+            padding-left: 20px;
+        }
+        /* Pie de página */
+        
+        footer {
+            margin-top: 30px;
+            padding: 20px 0;
+            border-top: 1px solid #a2a9b1;
+            font-size: 0.9rem;
+            color: #54595d;
+            text-align: center;
+        }
+        /* Elementos de contenido */
+        
+        .toc {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .info-box {
+            background-color: #f8f9fa;
+            border: 1px solid #a2a9b1;
+            padding: 15px;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .info-box h3 {
+            margin-top: 0;
+        }
+        /* Responsive */
+        
+        @media (max-width: 768px) {
+            .main-content {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                margin-left: 0;
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Enciclopedia Tecnológica</div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#">Portada</a></li>
+                <li><a href="#">Portal de la comunidad</a></li>
+                <li><a href="#">Actualidad</a></li>
+                <li><a href="#">Cambios recientes</a></li>
+                <li><a href="#">Páginas especiales</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="content">
+                <h1>Protocolos Modernos y Medios de Transmisión</h1>
+
+                <div class="toc">
+                    <h2>Contenido</h2>
+                    <ol>
+                        <li><a href="#introduccion">Introducción</a></li>
+                        <li><a href="#protocolos-modernos">Protocolos modernos</a>
+                            <ol>
+                                <li><a href="#tcp-ip">TCP/IP</a></li>
+                                <li><a href="#http2-http3">HTTP/2 y HTTP/3</a></li>
+                                <li><a href="#quic">QUIC</a></li>
+                                <li><a href="#5g">Protocolos 5G</a></li>
+                            </ol>
+                        </li>
+                        <li><a href="#medios-transmision">Medios de transmisión</a>
+                            <ol>
+                                <li><a href="#fibra-optica">Fibra óptica</a></li>
+                                <li><a href="#cable-cobre">Cableado de cobre</a></li>
+                                <li><a href="#inalambrico">Transmisión inalámbrica</a></li>
+                                <li><a href="#satelital">Comunicación satelital</a></li>
+                            </ol>
+                        </li>
+                        <li><a href="#comparacion">Comparación con tecnologías actuales</a>
+                            <ol>
+                                <li><a href="#velocidad">Velocidad y capacidad</a></li>
+                                <li><a href="#latencia">Latencia</a></li>
+                                <li><a href="#confiabilidad">Confiabilidad</a></li>
+                                <li><a href="#costo">Costos e implementación</a></li>
+                            </ol>
+                        </li>
+                        <li><a href="#conclusion">Conclusión</a></li>
+                        <li><a href="#referencias">Referencias</a></li>
+                    </ol>
+                </div>
+
+                <h2 id="introduccion">Introducción</h2>
+                <p>En el mundo interconectado de hoy, la comunicación de datos es fundamental para prácticamente todos los aspectos de la vida moderna. Los protocolos de comunicación y los medios de transmisión forman la columna vertebral de esta infraestructura
+                    digital, permitiendo el intercambio de información a velocidades cada vez mayores y con una eficiencia sin precedentes.</p>
+
+                <p>Los protocolos modernos han evolucionado significativamente desde los primeros días de Internet, adaptándose a las demandas de aplicaciones en tiempo real, transmisión de video de alta definición y la Internet de las Cosas (IoT). De manera
+                    similar, los medios de transmisión han experimentado avances notables, desde la fibra óptica de alta velocidad hasta las redes inalámbricas de quinta generación (5G).</p>
+
+                <div class="info-box">
+                    <h3>Datos clave</h3>
+                    <p><strong>Ámbito:</strong> Telecomunicaciones, Redes de computadoras</p>
+                    <p><strong>Campos relacionados:</strong> Protocolos de Internet, Transmisión de datos, Redes de telecomunicaciones</p>
+                    <p><strong>Aplicaciones principales:</strong> Internet, Telefonía móvil, Redes de área local, Comunicaciones satelitales</p>
+                </div>
+
+                <h2 id="protocolos-modernos">Protocolos modernos</h2>
+
+                <h3 id="tcp-ip">TCP/IP</h3>
+                <p>El protocolo TCP/IP (Transmission Control Protocol/Internet Protocol) sigue siendo la base fundamental de las comunicaciones en Internet. Aunque fue desarrollado en la década de 1970, ha experimentado numerosas mejoras y sigue siendo relevante
+                    en la actualidad.</p>
+
+                <p>Las versiones modernas de TCP incluyen mejoras como:</p>
+                <ul>
+                    <li><strong>TCP BBR</strong> (Bottleneck Bandwidth and Round-trip propagation time): Desarrollado por Google, este algoritmo de control de congestión se centra en estimar el ancho de banda disponible y el tiempo de ida y vuelta (RTT) para
+                        optimizar el rendimiento.</li>
+                    <li><strong>TCP CUBIC</strong>: Es el algoritmo de control de congestión predeterminado en Linux y ha sido ampliamente adoptado en sistemas operativos modernos.</li>
+                    <li><strong>Mejoras en IPv6</strong>: La versión 6 del Protocolo de Internet resuelve problemas de agotamiento de direcciones y ofrece características de seguridad integradas.</li>
+                </ul>
+
+                <h3 id="http2-http3">HTTP/2 y HTTP/3</h3>
+                <p>HTTP/2, publicado en 2015, representó una mejora significativa sobre HTTP/1.1 al introducir:</p>
+                <ul>
+                    <li>Multiplexación de solicitudes sobre una misma conexión TCP</li>
+                    <li>Compresión de cabeceras</li>
+                    <li>Priorización de flujos</li>
+                    <li>Server push</li>
+                </ul>
+
+                <p>HTTP/3, estandarizado en 2022, lleva estas mejoras un paso más allá al reemplazar TCP con QUIC (Quick UDP Internet Connections) como protocolo de transporte, lo que resulta en:</p>
+                <ul>
+                    <li>Reducción significativa de la latencia</li>
+                    <li>Mejor rendimiento en conexiones con pérdida de paquetes</li>
+                    <li>Conexiones más rápidas al eliminar el handshake TCP+TLS</li>
+                </ul>
+
+                <h3 id="quic">QUIC</h3>
+                <p>QUIC es un protocolo de transporte desarrollado por Google que opera sobre UDP en lugar de TCP. Sus principales ventajas incluyen:</p>
+
+                <ul>
+                    <li><strong>Establecimiento de conexión más rápido</strong>: Combina el handshake de conexión y el handshake TLS, reduciendo la latencia inicial.</li>
+                    <li><strong>Multiplexación sin bloqueo de cabecera</strong>: Permite múltiples flujos de datos independientes sin el problema de bloqueo de cabecera que afecta a TCP.</li>
+                    <li><strong>Mejor movilidad</strong>: Mantiene las conexiones cuando los dispositivos cambian de red (por ejemplo, de Wi-Fi a datos móviles).</li>
+                    <li><strong>Control de congestión mejorado</strong>: Implementa algoritmos modernos de control de congestión.</li>
+                </ul>
+
+                <h3 id="5g">Protocolos 5G</h3>
+                <p>La quinta generación de tecnología móvil (5G) introduce nuevos protocolos y mejoras significativas:</p>
+
+                <ul>
+                    <li><strong>Network Slicing</strong>: Permite crear redes virtuales independientes sobre la misma infraestructura física, adaptadas a diferentes necesidades (IoT, comunicaciones críticas, banda ancha móvil mejorada).</li>
+                    <li><strong>Control y Plan de Usuario Separados (CUPS)</strong>: Separa el plano de usuario del plano de control, permitiendo un escalado más flexible y eficiente.</li>
+                    <li><strong>Service-Based Architecture (SBA)</strong>: Una arquitectura basada en servicios que utiliza APIs RESTful para la comunicación entre funciones de red.</li>
+                    <li><strong>Mejoras en eficiencia espectral</strong>: Técnicas como Massive MIMO y beamforming que aumentan significativamente la capacidad de las redes.</li>
+                </ul>
+
+                <h2 id="medios-transmision">Medios de transmisión</h2>
+
+                <h3 id="fibra-optica">Fibra óptica</h3>
+                <p>La fibra óptica representa el medio de transmisión por cable más avanzado disponible actualmente. Utiliza pulsos de luz para transmitir información a través de fibras de vidrio o plástico extremadamente delgadas.</p>
+
+                <p><strong>Ventajas de la fibra óptica:</strong></p>
+                <ul>
+                    <li><strong>Ancho de banda extremadamente alto</strong>: Capaz de transmitir terabits por segundo en distancias largas.</li>
+                    <li><strong>Baja atenuación</strong>: La señal puede viajar decenas de kilómetros sin necesidad de repetidores.</li>
+                    <li><strong>Inmunidad a interferencias electromagnéticas</strong>: No se ve afectada por ruido eléctrico.</li>
+                    <li><strong>Seguridad</strong>: Es difícil interceptar la transmisión sin ser detectado.</li>
+                </ul>
+
+                <p><strong>Tecnologías modernas en fibra óptica:</strong></p>
+                <ul>
+                    <li><strong>Fibra monomodo</strong>: Utilizada para largas distancias, con núcleo muy delgado que permite un solo modo de propagación de luz.</li>
+                    <li><strong>DWDM</strong> (Dense Wavelength Division Multiplexing): Permite multiplexar múltiples señales ópticas en una sola fibra usando diferentes longitudes de onda.</li>
+                    <li><strong>Fibra óptica multicore</strong>: Contiene múltiples núcleos dentro de una sola fibra, multiplicando la capacidad.</li>
+                </ul>
+
+                <h3 id="cable-cobre">Cableado de cobre</h3>
+                <p>A pesar de la superioridad técnica de la fibra óptica, el cableado de cobre sigue siendo ampliamente utilizado, especialmente en las últimas millas de conexión y en redes locales.</p>
+
+                <p><strong>Evolución del cableado de cobre:</strong></p>
+                <ul>
+                    <li><strong>DSL avanzado</strong>: Tecnologías como VDSL2 (Vectoring) y G.fast permiten velocidades de hasta 1 Gbps en distancias cortas sobre líneas telefónicas existentes.</li>
+                    <li><strong>Ethernet sobre cobre</strong>: Los estándares 2.5GBASE-T, 5GBASE-T y 10GBASE-T permiten velocidades de 2.5, 5 y 10 Gbps respectivamente sobre cableado de cobre categoría 5e, 6 y 6a.</li>
+                    <li><strong>Power over Ethernet (PoE)</strong>: Permite transmitir energía eléctrica junto con datos a dispositivos como puntos de acceso Wi-Fi, cámaras IP y teléfonos VoIP.</li>
+                </ul>
+
+                <h3 id="inalambrico">Transmisión inalámbrica</h3>
+                <p>Las comunicaciones inalámbricas han experimentado un desarrollo espectacular en las últimas décadas, con tecnologías como:</p>
+
+                <p><strong>Wi-Fi 6 (802.11ax) y Wi-Fi 6E:</strong></p>
+                <ul>
+                    <li>Mayor eficiencia en entornos congestionados mediante OFDMA</li>
+                    <li>Mejor rendimiento para múltiples dispositivos simultáneos</li>
+                    <li>Wi-Fi 6E amplía el espectro a la banda de 6 GHz</li>
+                    <li>Velocidades teóricas de hasta 9.6 Gbps</li>
+                </ul>
+
+                <p><strong>5G:</strong></p>
+                <ul>
+                    <li>Velocidades de hasta 20 Gbps en condiciones ideales</li>
+                    <li>Latencia ultra baja (1 ms o menos)</li>
+                    <li>Mayor capacidad para conectar hasta 1 millón de dispositivos por km²</li>
+                    <li>Uso de bandas de frecuencia milimétricas (mmWave) para alto rendimiento</li>
+                </ul>
+
+                <h3 id="satelital">Comunicación satelital</h3>
+                <p>Las comunicaciones por satélite han evolucionado desde sistemas tradicionales de órbita geoestacionaria (GEO) hacia constelaciones de órbita baja (LEO) que ofrecen menor latencia y mayor ancho de banda.</p>
+
+                <p><strong>Constelaciones LEO modernas:</strong></p>
+                <ul>
+                    <li><strong>Starlink</strong> (SpaceX): Miles de satélites en órbitas entre 550 y 1.200 km que ofrecen latencias de 20-40 ms y velocidades de hasta 300 Mbps.</li>
+                    <li><strong>OneWeb</strong>: Centrado en conectividad para empresas, gobiernos y comunidades rurales.</li>
+                    <li><strong>Project Kuiper</strong> (Amazon): En desarrollo, planea ofrecer servicios de banda ancha por satélite.</li>
+                </ul>
+
+                <h2 id="comparacion">Comparación con tecnologías actuales</h2>
+
+                <h3 id="velocidad">Velocidad y capacidad</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tecnología</th>
+                            <th>Velocidad máxima teórica</th>
+                            <th>Velocidad típica en uso real</th>
+                            <th>Capacidad de usuarios simultáneos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Fibra óptica (GPON)</td>
+                            <td>2.488 Gbps downstream / 1.244 Gbps upstream</td>
+                            <td>500 Mbps - 1 Gbps</td>
+                            <td>64-128 por fibra</td>
+                        </tr>
+                        <tr>
+                            <td>5G mmWave</td>
+                            <td>20 Gbps</td>
+                            <td>1-4 Gbps</td>
+                            <td>Hasta 1 millón/km²</td>
+                        </tr>
+                        <tr>
+                            <td>Wi-Fi 6</td>
+                            <td>9.6 Gbps</td>
+                            <td>1-2 Gbps</td>
+                            <td>50-100 por punto de acceso</td>
+                        </tr>
+                        <tr>
+                            <td>Starlink</td>
+                            <td>300 Mbps</td>
+                            <td>50-150 Mbps</td>
+                            <td>Limitado por celda</td>
+                        </tr>
+                        <tr>
+                            <td>Cobre (G.fast)</td>
+                            <td>1 Gbps</td>
+                            <td>500 Mbps</td>
+                            <td>1 por línea</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 id="latencia">Latencia</h3>
+
+                <p>La latencia, o tiempo de respuesta, es crucial para aplicaciones en tiempo real como juegos online, videollamadas y realidad virtual.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tecnología</th>
+                            <th>Latencia típica</th>
+                            <th>Latencia mínima</th>
+                            <th>Aplicaciones recomendadas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Fibra óptica</td>
+                            <td>5-20 ms</td>
+                            <td>1-2 ms</td>
+                            <td>Todas, especialmente aplicaciones críticas</td>
+                        </tr>
+                        <tr>
+                            <td>5G</td>
+                            <td>10-30 ms</td>
+                            <td>1 ms (URLLC)</td>
+                            <td>Móviles, IoT, realidad aumentada</td>
+                        </tr>
+                        <tr>
+                            <td>Wi-Fi 6</td>
+                            <td>10-40 ms</td>
+                            <td>3-5 ms</td>
+                            <td>Redes locales, dispositivos domésticos</td>
+                        </tr>
+                        <tr>
+                            <td>Satélite LEO</td>
+                            <td>20-40 ms</td>
+                            <td>15 ms</td>
+                            <td>Áreas remotas, backup</td>
+                        </tr>
+                        <tr>
+                            <td>Satélite GEO</td>
+                            <td>500-700 ms</td>
+                            <td>450 ms</td>
+                            <td>Broadcast, datos no críticos</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 id="confiabilidad">Confiabilidad</h3>
+
+                <p>La confiabilidad de una tecnología de transmisión se mide por su disponibilidad, tasa de error y resistencia a interferencias.</p>
+
+                <ul>
+                    <li><strong>Fibra óptica</strong>: Ofrece la mayor confiabilidad (99.999% o más) con tasas de error extremadamente bajas (BER típico de 10⁻¹²). Es inmune a interferencias electromagnéticas pero susceptible a cortes físicos.</li>
+                    <li><strong>5G</strong>: Diseñado para alta confiabilidad (99.999% para servicios críticos) con características como diversidad de antenas, handover suave y redundancia.</li>
+                    <li><strong>Wi-Fi 6</strong>: Mejora la confiabilidad en entornos congestionados pero sigue siendo susceptible a interferencias de otras redes y obstáculos físicos.</li>
+                    <li><strong>Satélite LEO</strong>: La confiabilidad puede verse afectada por condiciones atmosféricas y la necesidad de handover entre satélites.</li>
+                </ul>
+
+                <h3 id="costo">Costos e implementación</h3>
+
+                <p>El costo total de propiedad incluye tanto la inversión inicial como los gastos operativos a lo largo del tiempo.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tecnología</th>
+                            <th>Costo de implementación</th>
+                            <th>Costo de mantenimiento</th>
+                            <th>Tiempo de implementación</th>
+                            <th>Vida útil estimada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Fibra óptica</td>
+                            <td>Alto</td>
+                            <td>Bajo</td>
+                            <td>Largo (meses-años)</td>
+                            <td>25+ años</td>
+                        </tr>
+                        <tr>
+                            <td>5G</td>
+                            <td>Medio-alto</td>
+                            <td>Medio</td>
+                            <td>Medio (semanas-meses)</td>
+                            <td>10-15 años</td>
+                        </tr>
+                        <tr>
+                            <td>Wi-Fi 6</td>
+                            <td>Bajo-medio</td>
+                            <td>Bajo</td>
+                            <td>Corto (días-semanas)</td>
+                            <td>5-7 años</td>
+                        </tr>
+                        <tr>
+                            <td>Satélite LEO</td>
+                            <td>Bajo (usuario)</td>
+                            <td>Medio</td>
+                            <td>Inmediato (horas)</td>
+                            <td>5-7 años (terminal)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 id="conclusion">Conclusión</h2>
+
+                <p>Los protocolos modernos y los medios de transmisión han evolucionado para satisfacer las demandas crecientes de ancho de banda, baja latencia y conectividad ubicua. Cada tecnología tiene sus fortalezas y casos de uso específicos:</p>
+
+                <ul>
+                    <li>La <strong>fibra óptica</strong> sigue siendo la opción preferida para backbone de red y conexiones fijas de alta capacidad donde la infraestructura lo permite.</li>
+                    <li>El <strong>5G</strong> ofrece un equilibrio entre movilidad y rendimiento, siendo ideal para comunicaciones móviles de alta velocidad y aplicaciones IoT masivas.</li>
+                    <li>El <strong>Wi-Fi 6/6E</strong> domina en entornos locales, proporcionando conectividad de alta velocidad para dispositivos personales y empresariales.</li>
+                    <li>Las <strong>constelaciones de satélites LEO</strong> están cerrando la brecha digital al ofrecer conectividad de baja latencia en áreas remotas y rurales.</li>
+                </ul>
+
+                <p>El futuro apunta hacia la convergencia de estas tecnologías, donde redes heterogéneas (HetNets) combinarán múltiples medios de transmisión y protocolos para ofrecer conectividad continua y adaptativa. Protocolos como QUIC y arquitecturas
+                    como la de 5G están sentando las bases para esta evolución, priorizando la eficiencia, seguridad y experiencia del usuario final.</p>
+
+                <h2 id="referencias">Referencias</h2>
+
+                <div class="references">
+                    <ol>
+                        <li>IETF RFC 9000 - QUIC: A UDP-Based Multiplexed and Secure Transport</li>
+                        <li>3GPP TS 23.501 - System Architecture for the 5G System</li>
+                        <li>IEEE 802.11ax-2021 - Standard for Information Technology</li>
+                        <li>ITU-T G.989 series - 40-Gigabit-capable passive optical networks (NG-PON2)</li>
+                        <li>FCC 5G Fund for Rural America Report and Order</li>
+                        <li>Starlink Technical Specifications, SpaceX</li>
+                        <li>Akamai State of Internet Report 2023</li>
+                        <li>Ericsson Mobility Report, November 2023</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="info-box">
+                    <h3>Protocolos Modernos</h3>
+                    <p><strong>Desarrollador(es):</strong> IETF, 3GPP, IEEE</p>
+                    <p><strong>Primera publicación:</strong> 1974 (TCP), 2015 (HTTP/2), 2018 (5G)</p>
+                    <p><strong>Última versión:</strong> HTTP/3 (2022), 5G Advanced (2024)</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Medios de Transmisión</h3>
+                    <p><strong>Tipos:</strong></p>
+                    <ul>
+                        <li>Guiados (cable)
+                            <ul>
+                                <li>Fibra óptica</li>
+                                <li>Cobre (par trenzado, coaxial)</li>
+                            </ul>
+                        </li>
+                        <li>No guiados (inalámbricos)
+                            <ul>
+                                <li>Radiofrecuencia</li>
+                                <li>Microondas</li>
+                                <li>Satélite</li>
+                                <li>Infrarrojo</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3>Enlaces relacionados</h3>
+                    <ul>
+                        <li><a href="#">Red de área amplia</a></li>
+                        <li><a href="#">Red de área local</a></li>
+                        <li><a href="#">Internet de las cosas</a></li>
+                        <li><a href="#">Computación en la nube</a></li>
+                        <li><a href="#">Edge computing</a></li>
